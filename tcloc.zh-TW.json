@@ -1,0 +1,42 @@
+{
+  "_config": {
+    "project": "Gearsetter",
+    "include": [
+      "Windows/*.cs"
+    ],
+    "extra_calls": {
+      "ImGui.TableSetupColumn": {
+        "args": [
+          0
+        ],
+        "kind": "T"
+      },
+      "base": {
+        "args": [
+          0
+        ],
+        "kind": "L"
+      }
+    },
+    "hooks": [
+      {
+        "file": "GearsetterPlugin.cs",
+        "find": "_pluginInterface = pluginInterface;",
+        "replace": "_pluginInterface = pluginInterface; TcLoc.Pi = pluginInterface;"
+      }
+    ]
+  },
+  "strings": {
+    "Gearsetter - Config": "Gearsetter - 設定",
+    "Show recommendations when entering Grand Company area": "進入大國防聯軍區域時顯示建議",
+    "Equipment Browser": "裝備瀏覽器",
+    "Class/Job": "職業",
+    "Category": "分類",
+    "Only show items matching your level": "只顯示符合目前等級的物品",
+    "Only show owned items": "只顯示已擁有的物品",
+    "Hide normal quality items": "隱藏 NQ 物品",
+    "Name": "名稱",
+    "Level": "等級",
+    "Damage": "傷害"
+  }
+}
