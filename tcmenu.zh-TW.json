@@ -1,0 +1,16 @@
+{
+  "project": "Gearsetter",
+  "hook": {
+    "file": "Gearsetter/GearsetterPlugin.cs",
+    "after": "ArgumentNullException.ThrowIfNull(dataManager);",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "Find gear upgrades",
+    "zh": "尋找可升級的裝備"
+  },
+  "Description": {
+    "en": "Browse through all gear pieces available for each class/job and show possible upgrades",
+    "zh": "瀏覽各職業可用的所有裝備，並顯示可升級的選項。"
+  }
+}

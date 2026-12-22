@@ -48,7 +48,7 @@ public sealed class GearsetterPlugin : IDalamudPlugin
     public GearsetterPlugin(IDalamudPluginInterface pluginInterface, ICommandManager commandManager, IChatGui chatGui,
         IDataManager dataManager, IPluginLog pluginLog, IClientState clientState, IObjectTable objectTable)
     {
-        ArgumentNullException.ThrowIfNull(dataManager);
+        ArgumentNullException.ThrowIfNull(dataManager); TcMenu.Init(pluginInterface);
 
         _pluginInterface = pluginInterface; TcLoc.Pi = pluginInterface;
         _commandManager = commandManager;
