@@ -3,8 +3,8 @@
   "Author": "Liza Carvelli",
   "DalamudApiLevel": 13,
   "AssemblyVersion": "4.3.0.0",
-  "Punchline": "Find gear upgrades",
-  "Description": "Browse through all gear pieces available for each class/job and show possible upgrades",
+  "Punchline": "No longer updated, to be removed with API14. Please switch to Stylist.",
+  "Description": "No longer updated. It will be removed from this repository with the API14 update. Please switch to Stylist. Note that Stylist changes your gearsets directly.\n\nBrowse through all gear pieces available for each class/job and show possible upgrades",
   "RepoUrl": "https://git.carvel.li/liza/Gearsetter",
   "IconUrl": "https://plugins.carvel.li/icons/Gearsetter.png",
   "Tags": [

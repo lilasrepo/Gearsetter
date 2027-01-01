@@ -9,8 +9,8 @@ internal static class TcMenu
     // property, English fallback, zh-TW
     private static readonly string[][] Texts =
     {
-        new[] { "Punchline", "Find gear upgrades", "尋找可升級的裝備" },
-        new[] { "Description", "Browse through all gear pieces available for each class/job and show possible upgrades", "瀏覽各職業可用的所有裝備，並顯示可升級的選項。" },
+        new[] { "Punchline", "No longer updated, to be removed with API14. Please switch to Stylist.", "已停止更新，API14 改版時移除，請改用 Stylist。" },
+        new[] { "Description", "No longer updated. It will be removed from this repository with the API14 update. Please switch to Stylist. Note that Stylist changes your gearsets directly.\n\nBrowse through all gear pieces available for each class/job and show possible upgrades", "已停止更新，API14 改版時會從這個存放庫移除。請改用 Stylist。請注意，Stylist 會直接修改你的套裝。\n\n瀏覽各職業可用的所有裝備，並顯示可升級的選項。" },
     };
 
     private static readonly string?[] Original = new string?[Texts.Length];
